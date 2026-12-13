@@ -1,6 +1,6 @@
 using System;
 
-namespace BasicExtensions
+namespace BasicCSharpExtensions
 {
     /// <summary>
     /// A class that extends the functionality of System.Random class with additional methods and utilities.
