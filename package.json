@@ -1,5 +1,5 @@
 {
-  "name": "com.sightafter.BasicCSharpExtensions",
+  "name": "com.sightafter.basiccsharpextensions",
   "version": "1.0.0",
   "displayName": "Basic C# Extensions",
   "description": "Useful extension methods for System.Random.",
