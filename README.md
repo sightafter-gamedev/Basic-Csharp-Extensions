@@ -1,2 +1,2 @@
-# Basic-Csharp-Extensions
+# Basic C# Extensions
 Basic C# extensions.
