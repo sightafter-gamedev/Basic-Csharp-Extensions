@@ -1,0 +1,10 @@
+{
+  "name": "com.sightafter.BasicCSharpExtensions",
+  "version": "1.0.0",
+  "displayName": "Basic C# Extensions",
+  "description": "Useful extension methods for System.Random.",
+  "unity": "2021.3",
+  "author": {
+    "name": "sightafter"
+  }
+}
